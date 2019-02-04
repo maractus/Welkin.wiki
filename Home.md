@@ -1,0 +1,1 @@
+## # GodList: https://docs.google.com/document/d/101W38DJLUU9ptjYB9yHPEG4yeWdVnN-idTK7aJ4oXvA/edit
